@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hotel Booking Form</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="booking-container">
+
+<h2>Hotel Booking Form</h2>
+
+<form id="bookingForm">
+
+<div class="form-group">
+<label>Check-in Date</label>
+<input type="date" id="checkin" required>
+</div>
+
+<div class="form-group">
+<label>Check-out Date</label>
+<input type="date" id="checkout" required>
+</div>
+
+<div class="form-group">
+<label>Room Type</label>
+
+<select required>
+<option value="">Select Room</option>
+<option>Single Room</option>
+<option>Double Room</option>
+<option>Deluxe Room</option>
+<option>Suite</option>
+</select>
+
+</div>
+
+<div class="form-group">
+<label>Guest Count</label>
+<input type="number" min="1" max="10" required>
+</div>
+
+<div class="form-group">
+<label>Special Requests</label>
+<textarea rows="3"></textarea>
+</div>
+
+<button type="submit">Book Room</button>
+
+<p id="message"></p>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
