@@ -53,13 +53,8 @@ If validation fails, error messages are shown to guide the user.
 - Making the form responsive for different screen sizes.
 
 ## Live Project Link
-(Paste your deployed GitHub Pages link here)
-
-Example:
 https://samruddhikale25.github.io/hotel-booking-form/
 
 ## GitHub Repository Link
-Paste your repository link here.
-
-Example:
 https://github.com/samruddhikale25/hotel-booking-form
+
